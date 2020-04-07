@@ -9,6 +9,12 @@ In case you have not created as instructed in the Annotation module wiki page, c
 
 **/Knowledge_bases** --> directory with genome assemblies (fasta and indexed genomes), RNAcentral.gff3 and miRBase.gff and 3'UTR (to receive these knowledge bases please send email to **isomiR_window1.0@gmail.com** write the **species code** in **subject**. Then you will receive a link to transfer all the required files.
 
+**/list_mRNA_targets**--> final list of mRNA targets that in inputed by TopGo (in case the user selects TargetScan and Miranda a list corresponding to the overlap of the results obtained from these predictors is produced
+
+**/inputs_to_target_predictor** --> fasta file with miRNA or isomiR sequences for which mRNA targets are to be predicted
+
+**/results --> folder where results obtained from a single target predictor are written as well as the results from the gene set enrichment analysis provided by TopGo
+
 **Species code** 
             
             Bos_taurus
@@ -36,8 +42,11 @@ In case you have not created as instructed in the Annotation module wiki page, c
 Requires:
 
 **Species.pl**
+
 **R_topGO.R**
+
 **targetfinder.pl**
+
 **targetscan_70.pl**
 
-   `perl functional.pl <jobID> , $path_input_functional, $path_folder_inputs, $path_to_output, $species, $TargetScan, $miRanda, $targetFinder`
+   `perl functional.pl <jobID> , <pathto>/Knowledge_bases <pathto>/list_mRNA_targets <pathto>/inputs_to_target_predictor <pathto>/results <speciescode>, <TargetScan "yes" or "no"> <miRanda "yes" or "no"> <targetFinder "yes" or "no">`
