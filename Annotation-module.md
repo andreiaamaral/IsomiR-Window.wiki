@@ -37,9 +37,9 @@ then inside this one create subdirectories
 
 /fastq_file --> directory with fastq files (files should be trimmed for adapters and advised to be already filtered for read quality)
 
-/Knowledge_bases --> directory with genome assemblies (fasta and indexed genomes), RNAcentral.gff3 and miRBase.gff (to receive these knowledge bases please send email to isomiR_window1.0@gmail.com write species code in subject. Then you will receive a link to transfer all the required files.
+/Knowledge_bases --> directory with genome assemblies (fasta and indexed genomes), RNAcentral.gff3 and miRBase.gff (to receive these knowledge bases please send email to isomiR_window1.0@gmail.com write the **species code** in **subject**. Then you will receive a link to transfer all the required files.
 
-Species code 
+**Species code** 
             
             Bos_taurus
             Canis_familiaris
