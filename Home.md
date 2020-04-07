@@ -1,4 +1,4 @@
-![](https://www.flickr.com/gp/187824050@N04/27a3s3)
+![]()
 
 
 ## Using the IsomiR Window standalone pipeline for the annotation module
