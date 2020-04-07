@@ -1,3 +1,4 @@
+![](https://github.com/andreiaamaral/IsomiR-Window/blob/master/IsomirPNGcopy_logo.jpg)
 
 ## Using the IsomiR Window standalone pipeline for the functional module
 
