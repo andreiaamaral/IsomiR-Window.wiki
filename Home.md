@@ -1,3 +1,6 @@
+![](https://www.flickr.com/gp/187824050@N04/p40p96)
+
+
 ## Using the IsomiR Window standalone pipeline for the annotation module
 
 The annotation module has the follwoing main features:
