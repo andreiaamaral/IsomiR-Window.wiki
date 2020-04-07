@@ -72,7 +72,7 @@ NM= number of mismatches for alignment
 
 NMH= number of allowed multiple hits for read mapping
 
-Bowtie runs in --best strata-- setting
+Bowtie runs in ***--best strata--*** setting
  
 **running command**
  
@@ -87,7 +87,7 @@ Bowtie runs in --best strata-- setting
 /find_isomirs_results/SAMs_VCFs
 
 ### Step 5 -download and run find_isomiRs.pl
- It requires **Species.pl** and **species_hash.txt**
+Requires: **Species.pl** and **species_hash.txt**
  
  **running command**
  
@@ -132,7 +132,7 @@ e) file heatmap_'<jobID>'.png --> heatmap displaying hierarquical clustering of 
 
 this script allows to create summary tables that can be used to produce bar charts of read length distribution, piecharts of the proportion of ncRNAs and of miRNA biogenesis (3' or 5' arm) and it further creates a matrix of normalized counts at miRNA level aggregating the complexity of isomIRs.
 
-requires **species.pl**
+Requires: **Species.pl**
 
 **requires creating a directory for results:**
 /charts_C1
