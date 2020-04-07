@@ -3,7 +3,7 @@
 
 ## Using the IsomiR Window standalone pipeline for the annotation module
 
-The annotation module has the follwoing main features:
+The annotation module has the following main features:
 
 -maps reads to reference genome;
 
@@ -17,7 +17,7 @@ The annotation module has the follwoing main features:
 
 /results_IsomiR_window
 
-then inside this one create subdirectories
+**then inside this one create subdirectories**
 
 /bowtie_stats --> files with bowtie alignment statistics
 
@@ -65,12 +65,16 @@ then inside this one create subdirectories
 
 
 ### Step 3 - download and run find_ncRNAs.pl
- It requires Species.pl and species_hash.txt
- NM= number of mismatches for alignment
- NMH= number of allowed multiple hits for aligment
- Bowtie runs in --best strata-- setting
  
- running command
+It requires **Species.pl** and **species_hash.txt**
+ 
+NM= number of mismatches for alignment
+
+NMH= number of allowed multiple hits for read mapping
+
+Bowtie runs in --best strata-- setting
+ 
+**running command**
  
     perl <directoryforscript>/find_ncRNAs.pl  <pathto>/Knowledge_bases./ <pathto>/fastq_file <pathto>/results_IsomiR_window/bowtie_stats, <pathto>/Log_processing_files <pathto>/Log_done_files <pathto>/filtered_SAM <pathto>/individual_SAM_results <pathto>/Htseq_outputs/individual_ncRNAs <pathto>/Htseq_outputs/counts_ncRNAs <pathto>/fastq_file/<name_fastq_file> <NM> <NMH> <species code>
  
@@ -83,16 +87,16 @@ then inside this one create subdirectories
 /find_isomirs_results/SAMs_VCFs
 
 ### Step 5 -download and run find_isomiRs.pl
- It requires Species.pl and species_hash.txt
+ It requires **Species.pl** and **species_hash.txt**
  
- running command
+ **running command**
  
     perl <directoryforscript>/find_isomiRs.pl <pathto>/Knowledge_bases <pathto>/filtered_SAM <pathto>/individual_SAM_results <pathto>/not_ambiguous <pathto>/ambiguous <pathto>/filtered_SAM/<nameof_filtered_SAMfile> <species code>
     
     
-### Step 6 - Download scripts: Deseq.pl and Rdeseq.R. These scripts prepare matrix of isomiR counts and of ncRNA counts accross all replicates in two experimental conditions and perform testing for differential expression using Deseq. 
+### Step 6 - Download scripts: **Deseq.pl** and **Rdeseq.R**. These scripts prepare matrix of isomiR counts and of ncRNA counts across all replicates in two experimental conditions and perform testing for differential expression using Deseq. 
 
-this script has been created to generate read count matrices for ncRNAs and for IsomiRs of two experimental conditions so it requires the existance of the following directories:
+this script has been created to generate read count matrices for ncRNAs and for IsomiRs of two experimental conditions so it requires the existence of the following directories:
 
 C1/find_isomirs_results/isomirs/not_ambiguous
 C2/find_isomirs_results/isomirs/not_ambiguous
@@ -103,17 +107,17 @@ C2/find_isomirs_results/isomirs/not_ambiguous
 
 
 
-running command
+**running command**
 
      perl <directoryforscript>/deseq.pl <jobID> <pathto>/C1/find_isomirs_results/isomirs/not_ambiguous <pathto>/C2/find_isomirs_results/isomirs/not_ambiguous <pathto>/C1/Htseq_outputs/individual_ncRNAs <pathto>/C2/Htseq_outputs/individual_ncRNAs /input_DESeq /log_DESeq <paired or unpaired>
 
-after this step the required inputs for differential expression testing for IsomiRs and for ncRNAs (written at/input_DESeq) are prepared
-create diretory to send Deseq analysis output.
+after this step the required inputs for differential expression testing for IsomiRs and for ncRNAs (written at/input_DESeq) are prepared.
+
+then create directory to send Deseq analysis output.
+
 /output_DESeq
  
-                                                                                                                                                   
-then
-running command
+                                                                                                                                                  **running command**
 
     Rscript Rdeseq.R <jobID> /input_DESeq /output_DESeq <choose design: paired or unpaired> <choose p-value: 0.05 or 0.10>
 
@@ -124,18 +128,18 @@ b) file TableDE_'<jobID>'.txt' --> a Tab delimited matrix with the results of th
 d) file MAplot_'<jobID>'.pdf --> MA plot
 e) file heatmap_'<jobID>'.png --> heatmap displaying hierarquical clustering of samples including the top15 differentially expressed IsomiRs.
     
-### Step 7 - Download charts.pl and run it to summary stats of previous analysis: read length distribution, ncRNA counts, isomiRs Biogenesis, frequency of IsomiR types and miRNA normalized count matrix 
+### Step 7 - Download **charts.pl** and run it to generate summary stats of previous analysis: read length distribution, ncRNA counts, isomiR's Biogenesis, frequency of IsomiR types and miRNA normalized count matrix 
 
 this script allows to create summary tables that can be used to produce bar charts of read length distribution, piecharts of the proportion of ncRNAs and of miRNA biogenesis (3' or 5' arm) and it further creates a matrix of normalized counts at miRNA level aggregating the complexity of isomIRs.
 
-requires species.pl
+requires **species.pl**
 
-requires creating a directory for results:
+**requires creating a directory for results:**
 /charts_C1
 /charts_C2
 /summary_tables
 
-command
+**running command**
 
      perl charts.pl <jobID> <pathto>/C1/find_isomirs_results/isomirs/not_ambiguous <pathto>/C2/find_isomirs_results/isomirs/not_ambiguous <pathto>/C1/find_isomirs_results/isomirs/ambiguous <pathto>/C2/find_isomirs_results/isomirs/ambiguous 
 	<pathto>/C1/Htseq_outputs/individual_ncRNAs <pathto>/C2/Htseq_outputs/individual_ncRNAs <pathto>/charts_C1 <pathto>/charts_C2 <pathto>/summary_tables <speciescode>
@@ -151,12 +155,13 @@ command
  Final_TableDE_<jobID>.txt --> summary statistics of isomiR counts for each condition (mean and stdev)
  miRNA_normalized_counts_<jobID>.txt --> normalized miRNA counts for each replicate in each condition
 
-### Step 8 -Download script mirdeep.pl and merged_arf_and_collapsed_id.pl to perform miRNA prediction and incorporation of novel miRNAs in the species miRNA annotation
-The IsomiR Window pipeline provides a script that can be used before step 5. This script enables de identification of novel miRNAs based in your data and allows if you desire you can add these novel miRNAs to the annotation of miRNAs of the corresponding species. In case you execute this script before find_isomiRs.pl, you will be able to identify the isomiRs that have been generated for these novel miRNAs as well. The script executes automatically miRdeep2 in caso of animal genomes or miRD2 in case of plant genomes. These predictions sometimes predict overlapping miRA percursors that overlap >=90%, the script creates an output that removes this redundancy, displaying in this case only the predictions with better score and better sequencing coverage. Nevertheless the full set of results is kept.
+### Step 8 -Download script **mirdeep.pl** and **merged_arf_and_collapsed_id.pl** to perform miRNA prediction and incorporation of novel miRNAs in the species miRNA annotation
+
+The IsomiR Window pipeline provides a script that can be used before step 5. This script enables de identification of novel miRNAs based in your data and allows if you desire you can add these novel miRNAs to the annotation of miRNAs of the corresponding species. In case you execute this script before **find_isomiRs.pl**, you will be able to identify the isomiRs that have been generated for these novel miRNAs as well. The script executes automatically miRdeep2 in caso of animal genomes or miRD2 in case of plant genomes. These predictions sometimes predict overlapping miRA percursors that overlap >=90%, the script creates an output that removes this redundancy, displaying in this case only the predictions with better score and better sequencing coverage. Nevertheless the full set of results is kept.
 
 You will see that in the command flag options <pathto>/filtered_SAM is repeated twice, this is due to the fact that the IsomiR Window web interface is designed for the comparison of two experimental conditions. In case you have that design  you will use <pathto>/C1/filtered_SAM and <pathto>/C2/filtered_SAM, otherwise you just repeat the same path twice. 
 	
-Requires: merged_arf_and_collapsed_id.pl
+Requires: **merged_arf_and_collapsed_id.pl**
 
 Before you run the script you must create two new folders:
 
@@ -164,21 +169,7 @@ Before you run the script you must create two new folders:
 
 /find_isomirs_results/miRprediction_results--> here it will be written the results of the novel miRNA prediction 
 
-running command
-
+**running command**
 
     perl <directoryforscript>/mirdeep.pl <jobID> <pathto>/Knowledge_bases <pathto>/filtered_SAM <pathto>/filtered_SAM /find_isomirs_results/miRprediction_input /find_isomirs_results/miRprediction_results yes <species code> <'C1', 'C2' ou 'both'> <minimum read stack (10, 50 ou 100)> <use annotation in prediction ("yes", "no")> <add novel miRNAs to annotation ("yes", "no")>
     
-## Using the IsomiR Window standalone pipeline for the functional module
-
-### Step 1 -Download functional.pl to perform miRNA target and gene set enrichmnet analysis on the set of identified targets 
-This script performs the following automated analysis: a) target prediction of miRNAs or isomiRs by invoking Miranda and/or TargetScan in the case of animal genomes or by invoking Targetfinder in the case of plant genomes.
-
-requires:
-
-Species.pl
-R_topGO.R
-targetfinder.pl
-targetscan_70.pl
-
-   `perl functional.pl `
