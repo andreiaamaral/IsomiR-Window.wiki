@@ -79,14 +79,14 @@ Bowtie runs in ***--best strata--*** setting
     perl <directoryforscript>/find_ncRNAs.pl  <pathto>/Knowledge_bases./ <pathto>/fastq_file <pathto>/results_IsomiR_window/bowtie_stats, <pathto>/Log_processing_files <pathto>/Log_done_files <pathto>/filtered_SAM <pathto>/individual_SAM_results <pathto>/Htseq_outputs/individual_ncRNAs <pathto>/Htseq_outputs/counts_ncRNAs <pathto>/fastq_file/<name_fastq_file> <NM> <NMH> <species code>
  
  
-### Step 4 -create the directory tree required for result outputs of find_isomiRs.pl
+### Step 4 - create the directory tree required for result outputs of find_isomiRs.pl
 /find_isomirs_results
 /find_isomirs_results/isomirs
 /find_isomirs_results/isomirs/ambiguous
 /find_isomirs_results/isomirs/not_ambiguous
 /find_isomirs_results/SAMs_VCFs
 
-### Step 5 -download and run find_isomiRs.pl
+### Step 5 - download and run find_isomiRs.pl
 Requires: **Species.pl** and **species_hash.txt**
  
  **running command**
@@ -155,7 +155,7 @@ Requires: **Species.pl**
  Final_TableDE_<jobID>.txt --> summary statistics of isomiR counts for each condition (mean and stdev)
  miRNA_normalized_counts_<jobID>.txt --> normalized miRNA counts for each replicate in each condition
 
-### Step 8 -Download script **mirdeep.pl** and **merged_arf_and_collapsed_id.pl** to perform miRNA prediction and incorporation of novel miRNAs in the species miRNA annotation
+### Step 8 - Download script **mirdeep.pl** and **merged_arf_and_collapsed_id.pl** to perform miRNA prediction and incorporation of novel miRNAs in the species miRNA annotation
 
 The IsomiR Window pipeline provides a script that can be used before step 5. This script enables de identification of novel miRNAs based in your data and allows if you desire you can add these novel miRNAs to the annotation of miRNAs of the corresponding species. In case you execute this script before **find_isomiRs.pl**, you will be able to identify the isomiRs that have been generated for these novel miRNAs as well. The script executes automatically miRdeep2 in caso of animal genomes or miRD2 in case of plant genomes. These predictions sometimes predict overlapping miRA percursors that overlap >=90%, the script creates an output that removes this redundancy, displaying in this case only the predictions with better score and better sequencing coverage. Nevertheless the full set of results is kept.
 
