@@ -15,7 +15,7 @@ Some of its features are:
 
 The IsomiR Window is deployed as a Virtual Machine. For full details about how to install and use the IsomiR Window VM  please go **http://isomir.fc.ul.pt/** to and read the IsomiRWindow_VM_instalation_manual.pdf.
 
-#Usage of the IsomiR Window pipeline
+ #Usage of the IsomiR Window pipeline
 
 The scripts that process data and invoke different tools can be used in standalone version. Please see wiki pages:
 
@@ -23,13 +23,13 @@ The scripts that process data and invoke different tools can be used in standalo
 
 **https://github.com/andreiaamaral/IsomiR-Window/wiki/Functional-module**
 
-#Contact
+ #Contact
 
 For IsomiR Window related questions please contact: andreiaamaral@fmv.ulisboa.pt
 
 
 
-#Funding
+ #Funding
 
 This project was co-funded by:
 
