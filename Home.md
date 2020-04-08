@@ -5,9 +5,11 @@ MiRNAs are small-non-coding-RNA molecules with ~22 nt in length that control gen
 The **IsomiR Window** performs the integrated analysis of small-RNA-seq datasets with a user-friendly graphical interface, enabling the discovery of all types of miRNA variants through a Web application. 
 Some of its features are:
 
-**1**Detection and quantification of animal or plant sncRNAs in two different experimental conditions, allowing for the processing of multiple datasets in simultaneous;
-**2**Identification of all possible types of isomiRs and prediction of their targets and consequent functional impact;
-**3**Generation of user-interactive plots and charts that can be customized and exported.
+**1** Detection and quantification of animal or plant sncRNAs in two different experimental conditions, allowing for the processing of multiple datasets in simultaneous;
+
+**2** Identification of all possible types of isomiRs and prediction of their targets and consequent functional impact;
+
+**3** Generation of user-interactive plots and charts that can be customized and exported.
 
 #Instalation and usage
 
