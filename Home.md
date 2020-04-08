@@ -11,11 +11,11 @@ Some of its features are:
 
 **3** Generation of user-interactive plots and charts that can be customized and exported.
 
-#H1 header #Instalation and usage
+ # Instalation and usage
 
 The IsomiR Window is deployed as a Virtual Machine. For full details about how to install and use the IsomiR Window VM  please go **http://isomir.fc.ul.pt/** to and read the IsomiRWindow_VM_instalation_manual.pdf.
 
- #Usage of the IsomiR Window pipeline
+ # Usage of the IsomiR Window pipeline
 
 The scripts that process data and invoke different tools can be used in standalone version. Please see wiki pages:
 
@@ -23,7 +23,7 @@ The scripts that process data and invoke different tools can be used in standalo
 
 **https://github.com/andreiaamaral/IsomiR-Window/wiki/Functional-module**
 
- #Contact
+ # Contact
 
 For IsomiR Window related questions please contact: andreiaamaral@fmv.ulisboa.pt
 
