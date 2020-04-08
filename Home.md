@@ -33,7 +33,6 @@ For IsomiR Window related questions please contact: andreiaamaral@fmv.ulisboa.pt
 
 This project was co-funded by:
 
-Grants: 
 
         FCT/UID/CVT/00276/2019
 
