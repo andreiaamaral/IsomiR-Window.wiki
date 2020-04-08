@@ -11,7 +11,7 @@ Some of its features are:
 
 **3** Generation of user-interactive plots and charts that can be customized and exported.
 
-#Instalation and usage
+#H1 header #Instalation and usage
 
 The IsomiR Window is deployed as a Virtual Machine. For full details about how to install and use the IsomiR Window VM  please go **http://isomir.fc.ul.pt/** to and read the IsomiRWindow_VM_instalation_manual.pdf.
 
