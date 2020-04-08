@@ -19,6 +19,10 @@ The IsomiR Window is deployed as a Virtual Machine. For full details about how t
 
 The scripts that process data and invoke different tools can be used in standalone version. Please see wiki pages:
 
+**https://github.com/andreiaamaral/IsomiR-Window/wiki/Annotation-module**
+
+**https://github.com/andreiaamaral/IsomiR-Window/wiki/Functional-module**
+
 #Contact
 
 For IsomiR Window related questions please contact: andreiaamaral@fmv.ulisboa.pt
