@@ -103,13 +103,13 @@ C2/find_isomirs_results/isomirs/not_ambiguous
 /C1/Htseq_outputs/individual_ncRNAs
 /C2/Htseq_outputs/individual_ncRNAs
 /input_DESeq
-/log_DESeq
+
 
 
 
 **running command**
 
-     perl <directoryforscript>/deseq.pl <jobID> <pathto>/C1/find_isomirs_results/isomirs/not_ambiguous <pathto>/C2/find_isomirs_results/isomirs/not_ambiguous <pathto>/C1/Htseq_outputs/individual_ncRNAs <pathto>/C2/Htseq_outputs/individual_ncRNAs /input_DESeq /log_DESeq <paired or unpaired>
+     perl <directoryforscript>/deseq.pl <jobID> <pathto>/C1/find_isomirs_results/isomirs/not_ambiguous <pathto>/C2/find_isomirs_results/isomirs/not_ambiguous <pathto>/C1/Htseq_outputs/individual_ncRNAs <pathto>/C2/Htseq_outputs/individual_ncRNAs /input_DESeq <Unpaired_Sample or Paired_Sample>
 
 after this step the required inputs for differential expression testing for IsomiRs and for ncRNAs (written at/input_DESeq) are prepared.
 
