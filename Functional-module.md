@@ -48,5 +48,7 @@ Requires:
 **targetfinder.pl**
 
 **targetscan_70.pl**
+1 =yes
+0 =no
 
-   `perl functional.pl <jobID> <pathto>/Knowledge_bases <pathto>/isomiR_list.FASTA <pathto>/inputs_to_target_predictor <pathto>/results <speciescode>, <TargetScan "yes" or "no"> <miRanda "yes" or "no"> <targetFinder "yes" or "no">`
+   `perl functional.pl <jobID> <pathto>/Knowledge_bases <pathto>/isomiR_list.FASTA <pathto>/inputs_to_target_predictor <pathto>/results <speciescode>, <TargetScan "1" or "0"> <miRanda "1" or "0"> <targetFinder "1" or "0">`
